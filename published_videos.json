@@ -294,5 +294,42 @@
       }
     ],
     "timestamp": "2026-12-02T08:51:29.865021+00:00"
+  },
+  {
+    "video_file": "ClarinetSpheric_15min_20261203_131221.mp4",
+    "youtube_id": "xpX7pJbgjG0",
+    "youtube_url": "https://youtu.be/xpX7pJbgjG0",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Clarinet & Piano | Idyll in the Silver Rain · Original Cinematic Clarinet (1080p HD)",
+    "piece_title": "Idyll in the Silver Rain",
+    "seed": 1850718087,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Snowfall"
+      },
+      {
+        "time": "02:47",
+        "title": "II. Embers"
+      },
+      {
+        "time": "05:30",
+        "title": "III. Reverie"
+      },
+      {
+        "time": "07:59",
+        "title": "IV. Dusk"
+      },
+      {
+        "time": "10:50",
+        "title": "V. Stillness"
+      },
+      {
+        "time": "13:01",
+        "title": "VI. Tide"
+      }
+    ],
+    "timestamp": "2026-12-03T13:24:47.860048+00:00"
   }
 ]
