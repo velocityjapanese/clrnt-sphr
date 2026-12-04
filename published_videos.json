@@ -331,5 +331,42 @@
       }
     ],
     "timestamp": "2026-12-03T13:24:47.860048+00:00"
+  },
+  {
+    "video_file": "ClarinetSpheric_15min_20261204_194015.mp4",
+    "youtube_id": "71gV4f18zMw",
+    "youtube_url": "https://youtu.be/71gV4f18zMw",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Clarinet & Piano | Melodie beneath the Glass Horizon · Original Cinematic Suite",
+    "piece_title": "Melodie beneath the Glass Horizon",
+    "seed": 1639565206,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Awakening"
+      },
+      {
+        "time": "02:50",
+        "title": "II. Drift"
+      },
+      {
+        "time": "05:35",
+        "title": "III. Ascent"
+      },
+      {
+        "time": "08:06",
+        "title": "IV. Horizon"
+      },
+      {
+        "time": "11:01",
+        "title": "V. Radiance"
+      },
+      {
+        "time": "13:13",
+        "title": "VI. Embers"
+      }
+    ],
+    "timestamp": "2026-12-04T19:52:57.110188+00:00"
   }
 ]
