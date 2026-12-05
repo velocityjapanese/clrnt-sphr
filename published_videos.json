@@ -368,5 +368,42 @@
       }
     ],
     "timestamp": "2026-12-04T19:52:57.110188+00:00"
+  },
+  {
+    "video_file": "ClarinetSpheric_15min_20261205_191014.mp4",
+    "youtube_id": "sBN9NGLC9dw",
+    "youtube_url": "https://youtu.be/sBN9NGLC9dw",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Clarinet & Piano | Hymn in the Snowfall · Original Cinematic Suite",
+    "piece_title": "Hymn in the Snowfall",
+    "seed": 1721669541,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Embers"
+      },
+      {
+        "time": "02:47",
+        "title": "II. Ascent"
+      },
+      {
+        "time": "05:30",
+        "title": "III. Awakening"
+      },
+      {
+        "time": "07:59",
+        "title": "IV. Radiance"
+      },
+      {
+        "time": "10:50",
+        "title": "V. Snowfall"
+      },
+      {
+        "time": "13:01",
+        "title": "VI. Reverie"
+      }
+    ],
+    "timestamp": "2026-12-05T19:23:12.767037+00:00"
   }
 ]
