@@ -442,5 +442,42 @@
       }
     ],
     "timestamp": "2026-12-06T19:20:23.127262+00:00"
+  },
+  {
+    "video_file": "ClarinetSpheric_15min_20261208_002615.mp4",
+    "youtube_id": "lPbv5BhyjQg",
+    "youtube_url": "https://youtu.be/lPbv5BhyjQg",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Clarinet & Piano | Prelude beyond the Fallen Snow · Original Cinematic (1080p HD)",
+    "piece_title": "Prelude beyond the Fallen Snow",
+    "seed": 873570646,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Return"
+      },
+      {
+        "time": "02:45",
+        "title": "II. Cascade"
+      },
+      {
+        "time": "05:25",
+        "title": "III. Stillness"
+      },
+      {
+        "time": "07:51",
+        "title": "IV. Awakening"
+      },
+      {
+        "time": "10:40",
+        "title": "V. Horizon"
+      },
+      {
+        "time": "12:48",
+        "title": "VI. Radiance"
+      }
+    ],
+    "timestamp": "2026-12-08T00:37:23.899372+00:00"
   }
 ]
