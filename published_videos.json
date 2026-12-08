@@ -479,5 +479,42 @@
       }
     ],
     "timestamp": "2026-12-08T00:37:23.899372+00:00"
+  },
+  {
+    "video_file": "ClarinetSpheric_15min_20261208_221646.mp4",
+    "youtube_id": "pWwT_tk1Uo0",
+    "youtube_url": "https://youtu.be/pWwT_tk1Uo0",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Clarinet & Piano | Interlude upon the Starless Sea",
+    "piece_title": "Interlude upon the Starless Sea",
+    "seed": 1678411801,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Horizon"
+      },
+      {
+        "time": "02:47",
+        "title": "II. Snowfall"
+      },
+      {
+        "time": "05:30",
+        "title": "III. Tide"
+      },
+      {
+        "time": "07:59",
+        "title": "IV. Dusk"
+      },
+      {
+        "time": "10:50",
+        "title": "V. Return"
+      },
+      {
+        "time": "13:01",
+        "title": "VI. Embers"
+      }
+    ],
+    "timestamp": "2026-12-08T22:32:01.567420+00:00"
   }
 ]
