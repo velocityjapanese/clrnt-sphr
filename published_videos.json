@@ -516,5 +516,42 @@
       }
     ],
     "timestamp": "2026-12-08T22:32:01.567420+00:00"
+  },
+  {
+    "video_file": "ClarinetSpheric_15min_20261210_012311.mp4",
+    "youtube_id": "GcpAytOBcec",
+    "youtube_url": "https://youtu.be/GcpAytOBcec",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Clarinet & Piano | Meditation beyond the Velvet Rain · Original Cinematic Clarinet",
+    "piece_title": "Meditation beyond the Velvet Rain",
+    "seed": 1474229233,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Stillness"
+      },
+      {
+        "time": "02:45",
+        "title": "II. Return"
+      },
+      {
+        "time": "05:25",
+        "title": "III. Snowfall"
+      },
+      {
+        "time": "07:51",
+        "title": "IV. Drift"
+      },
+      {
+        "time": "10:40",
+        "title": "V. Tide"
+      },
+      {
+        "time": "12:48",
+        "title": "VI. Dusk"
+      }
+    ],
+    "timestamp": "2026-12-10T01:38:34.098694+00:00"
   }
 ]
