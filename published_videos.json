@@ -590,5 +590,42 @@
       }
     ],
     "timestamp": "2026-12-11T04:29:12.331422+00:00"
+  },
+  {
+    "video_file": "ClarinetSpheric_15min_20261212_040058.mp4",
+    "youtube_id": "NQARalG7rDk",
+    "youtube_url": "https://youtu.be/NQARalG7rDk",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Clarinet & Piano | Cantilena upon the Northern Lights · Original Cinematic Suite",
+    "piece_title": "Cantilena upon the Northern Lights",
+    "seed": 2004540230,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Dusk"
+      },
+      {
+        "time": "02:46",
+        "title": "II. Ascent"
+      },
+      {
+        "time": "05:29",
+        "title": "III. Radiance"
+      },
+      {
+        "time": "07:59",
+        "title": "IV. Reverie"
+      },
+      {
+        "time": "10:50",
+        "title": "V. Return"
+      },
+      {
+        "time": "13:03",
+        "title": "VI. Stillness"
+      }
+    ],
+    "timestamp": "2026-12-12T04:10:24.909387+00:00"
   }
 ]
