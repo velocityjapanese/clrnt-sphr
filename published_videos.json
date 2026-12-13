@@ -627,5 +627,42 @@
       }
     ],
     "timestamp": "2026-12-12T04:10:24.909387+00:00"
+  },
+  {
+    "video_file": "ClarinetSpheric_15min_20261213_023921.mp4",
+    "youtube_id": "KtQQ5sR682I",
+    "youtube_url": "https://youtu.be/KtQQ5sR682I",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Clarinet & Piano | Hymn for the Fading Light · Original Cinematic Suite",
+    "piece_title": "Hymn for the Fading Light",
+    "seed": 456249231,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Snowfall"
+      },
+      {
+        "time": "02:51",
+        "title": "II. Cascade"
+      },
+      {
+        "time": "05:38",
+        "title": "III. Ascent"
+      },
+      {
+        "time": "07:58",
+        "title": "IV. Embers"
+      },
+      {
+        "time": "10:54",
+        "title": "V. Return"
+      },
+      {
+        "time": "12:55",
+        "title": "VI. Awakening"
+      }
+    ],
+    "timestamp": "2026-12-13T02:51:48.224636+00:00"
   }
 ]
