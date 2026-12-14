@@ -664,5 +664,42 @@
       }
     ],
     "timestamp": "2026-12-13T02:51:48.224636+00:00"
+  },
+  {
+    "video_file": "ClarinetSpheric_15min_20261214_022435.mp4",
+    "youtube_id": "SMYH1cy0IfM",
+    "youtube_url": "https://youtu.be/SMYH1cy0IfM",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Clarinet & Piano | Cantilena beneath the Glass Horizon · Original Cinematic Suite",
+    "piece_title": "Cantilena beneath the Glass Horizon",
+    "seed": 344496558,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Snowfall"
+      },
+      {
+        "time": "02:44",
+        "title": "II. Stillness"
+      },
+      {
+        "time": "05:24",
+        "title": "III. Cascade"
+      },
+      {
+        "time": "07:52",
+        "title": "IV. Awakening"
+      },
+      {
+        "time": "10:40",
+        "title": "V. Horizon"
+      },
+      {
+        "time": "12:51",
+        "title": "VI. Return"
+      }
+    ],
+    "timestamp": "2026-12-14T02:35:49.784129+00:00"
   }
 ]
