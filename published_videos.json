@@ -701,5 +701,42 @@
       }
     ],
     "timestamp": "2026-12-14T02:35:49.784129+00:00"
+  },
+  {
+    "video_file": "ClarinetSpheric_15min_20261215_082456.mp4",
+    "youtube_id": "VCoTIEJQx64",
+    "youtube_url": "https://youtu.be/VCoTIEJQx64",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Clarinet & Piano | Pastorale upon the Drowned Garden · Original Cinematic Clarinet",
+    "piece_title": "Pastorale upon the Drowned Garden",
+    "seed": 821916358,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Horizon"
+      },
+      {
+        "time": "02:50",
+        "title": "II. Ascent"
+      },
+      {
+        "time": "05:35",
+        "title": "III. Cascade"
+      },
+      {
+        "time": "08:06",
+        "title": "IV. Snowfall"
+      },
+      {
+        "time": "11:01",
+        "title": "V. Tide"
+      },
+      {
+        "time": "13:13",
+        "title": "VI. Stillness"
+      }
+    ],
+    "timestamp": "2026-12-15T08:36:28.044632+00:00"
   }
 ]
