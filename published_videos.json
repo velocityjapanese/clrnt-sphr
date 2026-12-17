@@ -812,5 +812,42 @@
       }
     ],
     "timestamp": "2026-12-16T20:22:52.175150+00:00"
+  },
+  {
+    "video_file": "ClarinetSpheric_15min_20261217_170917.mp4",
+    "youtube_id": "eLIw8MpCQso",
+    "youtube_url": "https://youtu.be/eLIw8MpCQso",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Clarinet & Piano | Meditation beneath the Northern Lights · Original Cinematic Suite",
+    "piece_title": "Meditation beneath the Northern Lights",
+    "seed": 588958304,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Reverie"
+      },
+      {
+        "time": "02:46",
+        "title": "II. Awakening"
+      },
+      {
+        "time": "05:29",
+        "title": "III. Snowfall"
+      },
+      {
+        "time": "07:59",
+        "title": "IV. Cascade"
+      },
+      {
+        "time": "10:50",
+        "title": "V. Tide"
+      },
+      {
+        "time": "13:03",
+        "title": "VI. Return"
+      }
+    ],
+    "timestamp": "2026-12-17T17:24:40.618188+00:00"
   }
 ]
