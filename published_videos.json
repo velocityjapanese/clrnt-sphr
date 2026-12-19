@@ -886,5 +886,42 @@
       }
     ],
     "timestamp": "2026-12-18T16:52:38.849253+00:00"
+  },
+  {
+    "video_file": "ClarinetSpheric_15min_20261219_154528.mp4",
+    "youtube_id": "JeKpil8ob1Q",
+    "youtube_url": "https://youtu.be/JeKpil8ob1Q",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Clarinet & Piano | Ballad beneath the Paper Lanterns · Original Cinematic (1080p HD)",
+    "piece_title": "Ballad beneath the Paper Lanterns",
+    "seed": 1473728329,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Cascade"
+      },
+      {
+        "time": "02:51",
+        "title": "II. Ascent"
+      },
+      {
+        "time": "05:38",
+        "title": "III. Snowfall"
+      },
+      {
+        "time": "07:58",
+        "title": "IV. Tide"
+      },
+      {
+        "time": "10:54",
+        "title": "V. Radiance"
+      },
+      {
+        "time": "12:55",
+        "title": "VI. Dusk"
+      }
+    ],
+    "timestamp": "2026-12-19T15:59:03.801026+00:00"
   }
 ]
