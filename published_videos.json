@@ -923,5 +923,42 @@
       }
     ],
     "timestamp": "2026-12-19T15:59:03.801026+00:00"
+  },
+  {
+    "video_file": "ClarinetSpheric_15min_20261220_160050.mp4",
+    "youtube_id": "xG_QRnq2EOw",
+    "youtube_url": "https://youtu.be/xG_QRnq2EOw",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Clarinet & Piano | Vespers upon the First Light",
+    "piece_title": "Vespers upon the First Light",
+    "seed": 1141957889,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Dusk"
+      },
+      {
+        "time": "02:46",
+        "title": "II. Awakening"
+      },
+      {
+        "time": "05:29",
+        "title": "III. Snowfall"
+      },
+      {
+        "time": "07:59",
+        "title": "IV. Tide"
+      },
+      {
+        "time": "10:50",
+        "title": "V. Ascent"
+      },
+      {
+        "time": "13:03",
+        "title": "VI. Radiance"
+      }
+    ],
+    "timestamp": "2026-12-20T16:15:13.934391+00:00"
   }
 ]
