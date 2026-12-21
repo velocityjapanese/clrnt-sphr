@@ -960,5 +960,42 @@
       }
     ],
     "timestamp": "2026-12-20T16:15:13.934391+00:00"
+  },
+  {
+    "video_file": "ClarinetSpheric_15min_20261221_200815.mp4",
+    "youtube_id": "SdB6kz80S0U",
+    "youtube_url": "https://youtu.be/SdB6kz80S0U",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Clarinet & Piano | Barcarolle in the Winter Lake · Original Cinematic Clarinet",
+    "piece_title": "Barcarolle in the Winter Lake",
+    "seed": 1299376341,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Reverie"
+      },
+      {
+        "time": "02:47",
+        "title": "II. Return"
+      },
+      {
+        "time": "05:30",
+        "title": "III. Radiance"
+      },
+      {
+        "time": "07:59",
+        "title": "IV. Drift"
+      },
+      {
+        "time": "10:50",
+        "title": "V. Tide"
+      },
+      {
+        "time": "13:01",
+        "title": "VI. Stillness"
+      }
+    ],
+    "timestamp": "2026-12-21T20:18:08.149017+00:00"
   }
 ]
