@@ -1034,5 +1034,42 @@
       }
     ],
     "timestamp": "2026-12-22T18:09:42.425499+00:00"
+  },
+  {
+    "video_file": "ClarinetSpheric_15min_20261223_174858.mp4",
+    "youtube_id": "3zx2dZSrqYE",
+    "youtube_url": "https://youtu.be/3zx2dZSrqYE",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Clarinet & Piano | Reverie for the Distant Shore · Original Cinematic (1080p HD)",
+    "piece_title": "Reverie for the Distant Shore",
+    "seed": 1178908492,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Cascade"
+      },
+      {
+        "time": "02:45",
+        "title": "II. Tide"
+      },
+      {
+        "time": "05:25",
+        "title": "III. Awakening"
+      },
+      {
+        "time": "07:51",
+        "title": "IV. Radiance"
+      },
+      {
+        "time": "10:40",
+        "title": "V. Horizon"
+      },
+      {
+        "time": "12:48",
+        "title": "VI. Ascent"
+      }
+    ],
+    "timestamp": "2026-12-23T18:01:09.333317+00:00"
   }
 ]
