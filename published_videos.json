@@ -1071,5 +1071,42 @@
       }
     ],
     "timestamp": "2026-12-23T18:01:09.333317+00:00"
+  },
+  {
+    "video_file": "ClarinetSpheric_15min_20261224_173704.mp4",
+    "youtube_id": "YX3bd1ZhtC4",
+    "youtube_url": "https://youtu.be/YX3bd1ZhtC4",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Clarinet & Piano | Reverie beneath the Velvet Sky · Original Cinematic Suite",
+    "piece_title": "Reverie beneath the Velvet Sky",
+    "seed": 2105280244,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Tide"
+      },
+      {
+        "time": "02:50",
+        "title": "II. Stillness"
+      },
+      {
+        "time": "05:35",
+        "title": "III. Awakening"
+      },
+      {
+        "time": "08:06",
+        "title": "IV. Radiance"
+      },
+      {
+        "time": "11:01",
+        "title": "V. Return"
+      },
+      {
+        "time": "13:13",
+        "title": "VI. Embers"
+      }
+    ],
+    "timestamp": "2026-12-24T17:52:34.344701+00:00"
   }
 ]
