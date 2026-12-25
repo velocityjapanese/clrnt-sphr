@@ -1108,5 +1108,42 @@
       }
     ],
     "timestamp": "2026-12-24T17:52:34.344701+00:00"
+  },
+  {
+    "video_file": "ClarinetSpheric_15min_20261225_173251.mp4",
+    "youtube_id": "5pOF6NbNRik",
+    "youtube_url": "https://youtu.be/5pOF6NbNRik",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Clarinet & Piano | Hymn in the Drowned Garden · Original Cinematic Suite",
+    "piece_title": "Hymn in the Drowned Garden",
+    "seed": 1016601906,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Stillness"
+      },
+      {
+        "time": "02:47",
+        "title": "II. Return"
+      },
+      {
+        "time": "05:30",
+        "title": "III. Radiance"
+      },
+      {
+        "time": "07:59",
+        "title": "IV. Dusk"
+      },
+      {
+        "time": "10:50",
+        "title": "V. Tide"
+      },
+      {
+        "time": "13:01",
+        "title": "VI. Horizon"
+      }
+    ],
+    "timestamp": "2026-12-25T17:47:04.626506+00:00"
   }
 ]
