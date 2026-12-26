@@ -1145,5 +1145,42 @@
       }
     ],
     "timestamp": "2026-12-25T17:47:04.626506+00:00"
+  },
+  {
+    "video_file": "ClarinetSpheric_15min_20261226_164908.mp4",
+    "youtube_id": "gtdFJBkDDU0",
+    "youtube_url": "https://youtu.be/gtdFJBkDDU0",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Clarinet & Piano | Lullaby of the Pale Horizon · Original Cinematic Suite",
+    "piece_title": "Lullaby of the Pale Horizon",
+    "seed": 2142272092,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Cascade"
+      },
+      {
+        "time": "02:47",
+        "title": "II. Radiance"
+      },
+      {
+        "time": "05:30",
+        "title": "III. Drift"
+      },
+      {
+        "time": "07:59",
+        "title": "IV. Stillness"
+      },
+      {
+        "time": "10:50",
+        "title": "V. Snowfall"
+      },
+      {
+        "time": "13:01",
+        "title": "VI. Awakening"
+      }
+    ],
+    "timestamp": "2026-12-26T17:00:44.987137+00:00"
   }
 ]
