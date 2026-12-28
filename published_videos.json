@@ -1219,5 +1219,42 @@
       }
     ],
     "timestamp": "2026-12-27T17:34:09.778928+00:00"
+  },
+  {
+    "video_file": "ClarinetSpheric_15min_20261228_212606.mp4",
+    "youtube_id": "oAyF-QXGD3g",
+    "youtube_url": "https://youtu.be/oAyF-QXGD3g",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Clarinet & Piano | Meditation beyond the Endless Blue · Original Cinematic Suite",
+    "piece_title": "Meditation beyond the Endless Blue",
+    "seed": 1269255650,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Awakening"
+      },
+      {
+        "time": "02:51",
+        "title": "II. Tide"
+      },
+      {
+        "time": "05:38",
+        "title": "III. Reverie"
+      },
+      {
+        "time": "07:58",
+        "title": "IV. Dusk"
+      },
+      {
+        "time": "10:54",
+        "title": "V. Horizon"
+      },
+      {
+        "time": "12:55",
+        "title": "VI. Radiance"
+      }
+    ],
+    "timestamp": "2026-12-28T21:38:37.949228+00:00"
   }
 ]
