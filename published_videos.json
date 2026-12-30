@@ -1293,5 +1293,42 @@
       }
     ],
     "timestamp": "2026-12-29T18:54:58.779654+00:00"
+  },
+  {
+    "video_file": "ClarinetSpheric_15min_20261230_184406.mp4",
+    "youtube_id": "uOBiLPwlrf4",
+    "youtube_url": "https://youtu.be/uOBiLPwlrf4",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Clarinet & Piano | Prelude of the Distant Shore · Original Cinematic Suite",
+    "piece_title": "Prelude of the Distant Shore",
+    "seed": 209539862,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Return"
+      },
+      {
+        "time": "02:46",
+        "title": "II. Snowfall"
+      },
+      {
+        "time": "05:29",
+        "title": "III. Stillness"
+      },
+      {
+        "time": "07:59",
+        "title": "IV. Cascade"
+      },
+      {
+        "time": "10:50",
+        "title": "V. Ascent"
+      },
+      {
+        "time": "13:03",
+        "title": "VI. Horizon"
+      }
+    ],
+    "timestamp": "2026-12-30T18:58:17.462958+00:00"
   }
 ]
