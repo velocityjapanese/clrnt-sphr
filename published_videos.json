@@ -1330,5 +1330,42 @@
       }
     ],
     "timestamp": "2026-12-30T18:58:17.462958+00:00"
+  },
+  {
+    "video_file": "ClarinetSpheric_15min_20261231_183154.mp4",
+    "youtube_id": "ql2jR1VbVqg",
+    "youtube_url": "https://youtu.be/ql2jR1VbVqg",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Clarinet & Piano | Evensong of the Northern Lights · Original Cinematic Suite",
+    "piece_title": "Evensong of the Northern Lights",
+    "seed": 2116345268,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Stillness"
+      },
+      {
+        "time": "02:57",
+        "title": "II. Ascent"
+      },
+      {
+        "time": "05:34",
+        "title": "III. Radiance"
+      },
+      {
+        "time": "07:58",
+        "title": "IV. Snowfall"
+      },
+      {
+        "time": "10:45",
+        "title": "V. Tide"
+      },
+      {
+        "time": "12:51",
+        "title": "VI. Cascade"
+      }
+    ],
+    "timestamp": "2026-12-31T18:41:58.234639+00:00"
   }
 ]
